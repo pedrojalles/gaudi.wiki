@@ -6,8 +6,8 @@ In order to quickly flash all of the SD cards we used [Etcher](https://www.balen
 
 To enable SSH on boot, create a file called `ssh` in the `/boot/` directory of each of the newly flashed SD cards containing Raspbian.
 
-`cd boot
-touch ssh`
+`cd boot`
+`touch ssh`
 
 This will enable SSH on boot for each of the Pis, with the default user `pi` and password `raspberry`.
 
