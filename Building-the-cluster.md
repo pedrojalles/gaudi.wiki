@@ -11,7 +11,7 @@ Rack assembly          |  Components
 <br />
 
 
-At the center of the system is a 16 port Gigabit switch (TL-SG1016D) allowing to connect all of the nodes and make use of their Gigabit Ethernet ports.
+At the center of the system is a 16 port Gigabit switch (TL-SG1016D) which connects all of the nodes and makes use of their Gigabit Ethernet ports.
 
 <br />
 
