@@ -16,6 +16,6 @@ At the center of the system is a 16 port Gigabit switch (TL-SG1016D) which conne
 <br />
 
 # Storage
-Each of the nodes is equipped with a 32GB MicroSD card for local storage. Adding to this is a 480GB SSD in an enclosure connected by USB to the login node, allowing us to have a parallel file system, suitably named gdifs after our cluster (dubbed from IBM's GPFS).
+Each of the nodes is equipped with a 32GB MicroSD card for local storage. Adding to this is a 480GB SSD in an enclosure connected by USB to the login node, allowing us to have a parallel file system, suitably named GDIFS after our cluster (dubbed from IBM's GPFS).
 
 <br />
