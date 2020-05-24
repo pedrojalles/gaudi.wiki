@@ -9,7 +9,7 @@ To enable SSH on boot, create a file called `ssh` in the `/boot/` directory of e
 `cd boot`  
 `touch ssh`
 
-This will enable SSH on boot for each of the Pis, with the default user `pi` and password `raspberry`.
+This will enable SSH on boot, with the default user `pi` and password `raspberry`.
 
 
 
