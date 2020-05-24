@@ -1,4 +1,4 @@
-# Installing Raspbian
+## Installing Raspbian
 
 First and foremost is the process of installing Raspbian on the 8 Raspberry Pis.
 
