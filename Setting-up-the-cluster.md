@@ -13,6 +13,8 @@ This will enable SSH on boot, with the default user `pi` and password `raspberry
 
 Once all of the SD cards have been flashed, we can start booting up one Pi at a time. After turning on each Pi repeat the following process:
 
+* Check the newly booted Pi's IP address on your router's web interface
+
 
 
 
